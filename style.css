@@ -1,0 +1,443 @@
+
+/* Icône menu */
+.menu-icon {
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* MENU LATERAL */
+.side-menu {
+    position: fixed;
+    top: 0;
+    right: -200px;   /* caché */
+    width: 180px;
+    height: 100%;
+    background: #005b63;
+    padding-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: 0.3s ease;
+}
+
+.side-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+/* Quand on clique sur ☰ → on affiche */
+#menu-toggle:checked ~ .side-menu {
+    right: 0;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f3ff;
+    color: #333;
+}
+    .footer {
+    background-color: #005b63; /* même vert foncé que ton header */
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 10px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* ANIMATIONS ACTIONS */
+.action-btn {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+}
+
+.action-btn:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.info-card,
+.action-btn {
+    border: 2px solid transparent;
+}
+
+.info-card:hover,
+.action-btn:hover {
+    border-color: rgba(0, 128, 255, 0.4);
+}
+
+/* ANIMATIONS INFO CARDS */
+.info-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.info-card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+/* Animation douce sur les abonnements */
+.sub-card {
+    transition: transform 0.25s ease, 
+                box-shadow 0.25s ease, 
+                border 0.25s ease;
+    border: 2px solid transparent;
+}
+
+.sub-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 10px 18px rgba(0,0,0,0.15);
+    border: 2px solid #3b52c8;
+}
+.action-btn {
+    border: 2px solid rgba(0,0,0,0.1); /* bordure légère */
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1); /* optionnel : joli effet */
+}
+.info-card {
+    border: 2px solid rgba(0,0,0,0.1);
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1); 
+}
+.info-card {
+    border: 2px solid rgba(0,0,0,0.1);
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1); 
+}
+
+/* TOP BAR */
+.topbar {
+    background: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu-icon {
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.logo {
+    width: 200px;
+}
+
+.welcome-bloc{
+    display: flex;
+    flex-direction: column;
+    margin-left:auto;
+
+}
+.welcome .small {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+/* SOLDE CARD */
+.balance-card {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.balance-card .label {
+    color: #777;
+}
+
+.amount {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.manager .name {
+    color: #0099cc;
+    font-weight: bold;
+}
+
+/* STATUS */
+.status {
+    text-align: center;
+    color: red;
+    margin-top: 10px;
+}
+
+.status {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    background: transparent; /* ou une couleur si tu veux */
+}
+
+.status h3{
+    display: inline-block;
+    padding-left: 100%; 
+    animation: slide-left 10s linear infinite;
+}
+
+@keyframes slide-left {
+    0% {
+        transform: translateX(100%); /* commence à droite */
+    }
+    100% {
+        transform: translateX(-100%); /* sort à gauche */
+    }
+}
+
+/* ACTION BUTTONS */
+.actions {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.action-btn {
+    width: 30%;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    background: white;
+}
+
+.action-btn span {
+    font-size: 24px;
+}
+
+.purple { background: #f1e9ff; }
+.yellow { background: #fff2d6; }
+.blue   { background: #e0f0ff; }
+
+/* INFO CARDS */
+.info-grid {
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.info-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.pink { background: #ffe7ea; }
+.cyan { background: #e4f7ff; }
+.purple2 { 
+    background: #f0e8ff; 
+    grid-column: span 2; /* plus large */
+}
+
+.info-card h2 {
+    margin: 5px 0 0 0;
+}
+
+/* SECTION TRANSACTIONS */
+.transactions {
+    margin: 20px;
+}
+
+.transactions-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.transactions-header h2 {
+    margin: 0;
+}
+
+.view-all {
+    color: #0057d9;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* ITEM */
+.transaction-item {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.tx-icon {
+    width: 40px;
+    margin-right: 10px;
+}
+
+.tx-info p {
+    margin: 0;
+}
+
+.tx-date {
+    font-weight: bold;
+}
+
+.tx-amount {
+    margin-left: auto;
+    font-weight: bold;
+}
+
+.negative {
+    color: red;
+}
+
+
+
+
+.subscriptions {
+    padding: 20px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-header a {
+    color: #3b52c8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.subscriptions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.sub-card {
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.sub-logo {
+    width: 70px;
+    margin-bottom: 10px;
+}
+
+.sub-type {
+    color: #777;
+    font-size: 13px;
+    margin-top: -5px;
+}
+
+.sub-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.sub-bottom button {
+    background: #0a6879;
+    border: none;
+    padding: 10px 14px;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.price {
+    font-weight: bold;
+}
+
+
+
+
+
+
+.cards {
+    padding: 20px;
+}
+
+.card-visa {
+    background: linear-gradient(135deg, #4d2fc1, #d44bdc);
+    padding: 25px;
+    border-radius: 20px;
+    color: #fff;
+    position: relative;
+}
+
+.icons {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.icons button {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255,255,255,0.3);
+    cursor: pointer;
+}
+
+.card-brand {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.card-info p {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+}
+
+.budgets {
+    padding: 20px;
+}
+
+.budget-item {
+    background: #fff;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.circle {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.blue { border: 4px solid #3e82fd; }
+.green { border: 4px solid #76c144; }
+
+.blue-text { color: #3e82fd; }
+.green-text { color: #76c144; }
+
+.budget-item p {
+    color: #888;
+    font-size: 13px;
+}

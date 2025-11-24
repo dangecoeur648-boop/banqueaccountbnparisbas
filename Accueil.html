@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Espace Client</title>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="welcome"></div>
+   <label for="menu-toggle" class="menu-icon">☰</label>
+        <img src="images/Logo.png" alt="Logo Banque" class="logo">
+        <div class="welcome-bloc">
+            <p class="small">Bienvenue dans votre espace client :</p>
+            <h2>PHILIPPE DUPONT</h2>
+        </div>
+    </div>
+</header>
+ <!-- MENU DÉROULANT (invisible au départ) -->
+<input type="checkbox" id="menu-toggle" hidden>
+
+
+
+<div class="side-menu">
+    <a href="connexion.html" onclick="logout()">Se déconnecter</a>
+    <a href="information.html">Profil</a>
+</div>
+
+
+
+<section class="balance-card">
+    <div>
+        <p class="label">Mon solde</p>
+        <h1 class="amount">+890.000,00 €</h1>
+    </div>
+    <div class="manager">
+        <p>Votre gestionnaire :</p>
+        <span class="name">FREDERIC DESTAEBEL</span>
+    </div>
+</section>
+
+<h3 class="status">STATUT DU COMPTE : BLOQUÉ.</h3>
+
+<section class="actions">
+    <div class="action-btn purple">
+        <span>⬇</span>
+        <p>Retraits</p>
+    </div>
+    <div class="action-btn yellow">
+        <span>➡</span>
+        <p>Virements</p>
+    </div>
+    <div class="action-btn blue">
+        <span>💳</span>
+        <p>Mes cartes</p>
+    </div>
+</section>
+
+<section class="info-grid">
+    <div class="info-card pink">
+        <img src="images/ecoonomie.png" class="tx-icon" alt="icon">
+        <p class="label">Mes économies</p>
+        <h2>100,00 €</h2>
+    </div>
+    <div class="info-card cyan">
+         <img src="images/epargne.png" class="tx-icon" alt="icon">
+        <p class="label">Compte d'épargne</p>
+        <h2>110,00 €</h2>
+    </div>
+    <div class="info-card purple2">
+         <img src="images/depense.webp" class="tx-icon" alt="icon">
+        <p class="label">Mes dépenses</p>
+        <h2>70,00 €</h2>
+    </div>
+</section>
+
+<section class="transactions">
+    <div class="transactions-header">
+        <h2>Historique de transactions</h2>
+        <a href="#" class="view-all">Afficher tout</a>
+    </div>
+
+    <div class="transaction-item">
+        <img src="images/euro.png" class="tx-icon" alt="icon">
+        <div class="tx-info">
+            <p class="tx-date">31/03/2022</p>
+            <p class="tx-label">Retrait de fonds</p>
+        </div>
+        <p class="tx-amount negative">-27,00 €</p>
+    </div>
+
+    <div class="transaction-item">
+        <img src="images/euro.png" class="tx-icon" alt="icon">
+        <div class="tx-info">
+            <p class="tx-date">30/03/2022</p>
+            <p class="tx-label">Retrait de fonds</p>
+        </div>
+        <p class="tx-amount negative">-12,00 €</p>
+    </div>
+
+    <div class="transaction-item">
+        <img src="images/euro.png" class="tx-icon" alt="icon">
+        <div class="tx-info">
+            <p class="tx-date">29/03/2022</p>
+            <p class="tx-label">Retrait de fonds</p>
+        </div>
+        <p class="tx-amount negative">-25,00 €</p>
+    </div>
+</section>
+
+
+
+<section class="subscriptions">
+    <div class="section-header">
+        <h2>Mes abonnements</h2>
+        <a href="#">Afficher tout</a>
+    </div>
+
+    <div class="subscriptions-grid">
+        
+        <div class="sub-card">
+            <img src="images/netflix.webp" class="sub-logo">
+            <h3>Netflix</h3>
+            <p class="sub-type">Debit Services Subscription</p>
+
+            <div class="sub-bottom">
+                <button>Payer immédiatement</button>
+                <span class="price">80,99 €</span>
+            </div>
+        </div>
+
+        <div class="sub-card">
+            <img src="images/tf1.webp" class="sub-logo">
+            <h3>My TF1</h3>
+            <p class="sub-type">Credit Services Subscription</p>
+
+            <div class="sub-bottom">
+                <button>Payer immédiatement</button>
+                <span class="price">75.00 €</span>
+            </div>
+        </div>
+
+        <div class="sub-card">
+            <img src="images/apple musique.png" class="sub-logo">
+            <h3>Apple Music</h3>
+            <p class="sub-type">Internet Monthly Subscription</p>
+
+            <div class="sub-bottom">
+                <button>Payer immédiatement</button>
+                <span class="price">10,50 €</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="cards">
+    <div class="section-header">
+        <h2>Mes cartes</h2>
+        <a href="#">Afficher tout</a>
+    </div>
+
+    <div class="card-visa">
+        <div class="icons">
+            <button class="edit">✏️</button>
+            <button class="delete">🗑️</button>
+        </div>
+
+        <h3 class="card-brand">VISA</h3>
+
+        <div class="card-info">
+            <p>Numéro de carte</p>
+            <h4>4633 4403 4474 8004</h4>
+
+            <div class="row">
+                <div>
+                    <p>Date d'expiration</p>
+                    <h4>08/26</h4>
+                </div>
+                <div>
+                    <p>CVV</p>
+                    <h4>031</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="budgets">
+    <div class="section-header">
+        <h2>Mes budgets</h2>
+        <a href="#">Afficher tout</a>
+    </div>
+
+    <div class="budget-item">
+        <div class="circle blue">25%</div>
+        <div>
+            <h3>Appartement</h3>
+            <p>Maison</p>
+        </div>
+        <span class="amount blue-text">5.000,00 €</span>
+    </div>
+
+    <div class="budget-item">
+        <div class="circle green">75%</div>
+        <div>
+            <h3>Education</h3>
+            <p>Lifestyle</p>
+        </div>
+        <span class="amount green-text">1.250,00 €</span>
+    </div>
+</section>
+<footer class="footer">
+    <p>Tous droits réservés © BNP Paribas</p>
+</footer>
+
+
+</body>
+</html>
